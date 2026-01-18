@@ -1,0 +1,13 @@
+#EXTM3U
+
+# AZ Kanalları
+#EXTINF:-1,AZ Playlist
+https://iptv-org.github.io/iptv/countries/az.m3u
+
+# TR Kanalları
+#EXTINF:-1,TR Playlist
+https://iptv-org.github.io/iptv/countries/tr.m3u
+
+# RU Kanalları
+#EXTINF:-1,RU Playlist
+https://iptv-org.github.io/iptv/countries/ru.m3u
